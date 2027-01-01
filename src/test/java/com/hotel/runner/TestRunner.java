@@ -1,4 +1,3 @@
-
 package com.hotel.runner;
 
 import org.testng.annotations.DataProvider;
@@ -7,7 +6,7 @@ import io.cucumber.testng.AbstractTestNGCucumberTests;
 import io.cucumber.testng.CucumberOptions;
 
 @CucumberOptions(
-        features = "src/test/resources/features/HotelSearch.feature",
+        features = "src/test/resources/features",
 
         glue = {
                 "com.hotel.stepdefinitions",
@@ -16,8 +15,8 @@ import io.cucumber.testng.CucumberOptions;
 
         plugin = {
                 "pretty",
-                "html:target/HotelSearchReport.html",
-                "json:target/HotelSearchReport.json"
+                "html:target/CucumberReport.html",
+                "json:target/CucumberReport.json"
         },
 
         monochrome = true
